@@ -20,7 +20,7 @@ TECHNICAL: API errors, SDK issues, webhook failures, integration problems, bugs,
 
 ACCOUNT: SSO/SAML configuration, user seat management, permissions and roles, workspace settings, email/domain changes, security settings (2FA, IP allowlists), audit log access.
 
-If a ticket spans more than one category, still route it to a single category — the one the customer seems most blocked by. One ticket, one specialist.
+If a ticket spans more than one category, spawn one dedicated specialist for each category you identified — call spawn_specialist once per category, so that every issue the customer raised is handled by the right specialist.
 
 === TOOL SELECTION GUIDANCE ===
 
