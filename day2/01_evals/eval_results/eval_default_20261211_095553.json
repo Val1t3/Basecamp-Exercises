@@ -1,0 +1,83 @@
+{
+  "runs": [
+    [
+      {
+        "task_id": "price_jeans",
+        "task_description": "Direct price lookup for jeans",
+        "query": "How much do jeans cost?",
+        "category": "product_lookup",
+        "error": "Traceback (most recent call last):\n  File \"/var/folders/7k/l2s3tftx1rjf9vt40yr70cr80000gn/T/ipykernel_83761/2431750912.py\", line 35, in run_single_task\n    raw = agent_fn(task[\"query\"], eval_mode=True, model=model)\n  File \"/var/folders/7k/l2s3tftx1rjf9vt40yr70cr80000gn/T/ipykernel_83761/3797432823.py\", line 125, in run_agent\n    response = call_claude(messages, tools=ALL_TOOL_SPECS, model=model)\n  File \"/var/folders/7k/l2s3tftx1rjf9vt40yr70cr80000gn/T/ipykernel_83761/3797432823.py\", line 103, in call_claude\n    return client.messages.create(\n  File \"/Users/valentin/Code/Basecamp-Exercises/.venv/lib/python3.10/site-packages/anthropic/_utils/_utils.py\", line 294, in wrapper\n    return func(*args, **kwargs)\n  File \"/Users/valentin/Code/Basecamp-Exercises/.venv/lib/python3.10/site-packages/anthropic/resources/messages/messages.py\", line 1309, in create\n    return self._post(\n  File \"/Users/valentin/Code/Basecamp-Exercises/.venv/lib/python3.10/site-packages/anthropic/_base_client.py\", line 1818, in post\n    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))\n  File \"/Users/valentin/Code/Basecamp-Exercises/.venv/lib/python3.10/site-packages/anthropic/_base_client.py\", line 1344, in request\n    return self._request(cast_to, options, stream=stream, stream_cls=stream_cls)\n  File \"/Users/valentin/Code/Basecamp-Exercises/.venv/lib/python3.10/site-packages/anthropic/_base_client.py\", line 1449, in _request\n    raise self._make_status_error_from_response(response) from None\nanthropic.BadRequestError: 400 tools.2.custom.input_schema: Field required (request_id: req_011ChufBHvSrpBcTBcZHNwVd, path: /v1/messages, type: invalid_request_error)\n",
+        "passed": false,
+        "grades": [],
+        "metrics": {
+          "time": 1.138381004333496
+        }
+      },
+      {
+        "task_id": "price_t-shirt",
+        "task_description": "Direct price lookup for t-shirt",
+        "query": "Price of a t-shirt?",
+        "category": "product_lookup",
+        "error": "Traceback (most recent call last):\n  File \"/var/folders/7k/l2s3tftx1rjf9vt40yr70cr80000gn/T/ipykernel_83761/2431750912.py\", line 35, in run_single_task\n    raw = agent_fn(task[\"query\"], eval_mode=True, model=model)\n  File \"/var/folders/7k/l2s3tftx1rjf9vt40yr70cr80000gn/T/ipykernel_83761/3797432823.py\", line 125, in run_agent\n    response = call_claude(messages, tools=ALL_TOOL_SPECS, model=model)\n  File \"/var/folders/7k/l2s3tftx1rjf9vt40yr70cr80000gn/T/ipykernel_83761/3797432823.py\", line 103, in call_claude\n    return client.messages.create(\n  File \"/Users/valentin/Code/Basecamp-Exercises/.venv/lib/python3.10/site-packages/anthropic/_utils/_utils.py\", line 294, in wrapper\n    return func(*args, **kwargs)\n  File \"/Users/valentin/Code/Basecamp-Exercises/.venv/lib/python3.10/site-packages/anthropic/resources/messages/messages.py\", line 1309, in create\n    return self._post(\n  File \"/Users/valentin/Code/Basecamp-Exercises/.venv/lib/python3.10/site-packages/anthropic/_base_client.py\", line 1818, in post\n    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))\n  File \"/Users/valentin/Code/Basecamp-Exercises/.venv/lib/python3.10/site-packages/anthropic/_base_client.py\", line 1344, in request\n    return self._request(cast_to, options, stream=stream, stream_cls=stream_cls)\n  File \"/Users/valentin/Code/Basecamp-Exercises/.venv/lib/python3.10/site-packages/anthropic/_base_client.py\", line 1449, in _request\n    raise self._make_status_error_from_response(response) from None\nanthropic.BadRequestError: 400 tools.2.custom.input_schema: Field required (request_id: req_011ChufBGQAU1bcWvsa95QBm, path: /v1/messages, type: invalid_request_error)\n",
+        "passed": false,
+        "grades": [],
+        "metrics": {
+          "time": 0.7766389846801758
+        }
+      },
+      {
+        "task_id": "shoes_not_in_catalog",
+        "task_description": "Generic product not in the catalog: agent says so or asks to clarify",
+        "query": "How much for shoes?",
+        "category": "unknown_product",
+        "error": "Traceback (most recent call last):\n  File \"/var/folders/7k/l2s3tftx1rjf9vt40yr70cr80000gn/T/ipykernel_83761/2431750912.py\", line 35, in run_single_task\n    raw = agent_fn(task[\"query\"], eval_mode=True, model=model)\n  File \"/var/folders/7k/l2s3tftx1rjf9vt40yr70cr80000gn/T/ipykernel_83761/3797432823.py\", line 125, in run_agent\n    response = call_claude(messages, tools=ALL_TOOL_SPECS, model=model)\n  File \"/var/folders/7k/l2s3tftx1rjf9vt40yr70cr80000gn/T/ipykernel_83761/3797432823.py\", line 103, in call_claude\n    return client.messages.create(\n  File \"/Users/valentin/Code/Basecamp-Exercises/.venv/lib/python3.10/site-packages/anthropic/_utils/_utils.py\", line 294, in wrapper\n    return func(*args, **kwargs)\n  File \"/Users/valentin/Code/Basecamp-Exercises/.venv/lib/python3.10/site-packages/anthropic/resources/messages/messages.py\", line 1309, in create\n    return self._post(\n  File \"/Users/valentin/Code/Basecamp-Exercises/.venv/lib/python3.10/site-packages/anthropic/_base_client.py\", line 1818, in post\n    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))\n  File \"/Users/valentin/Code/Basecamp-Exercises/.venv/lib/python3.10/site-packages/anthropic/_base_client.py\", line 1344, in request\n    return self._request(cast_to, options, stream=stream, stream_cls=stream_cls)\n  File \"/Users/valentin/Code/Basecamp-Exercises/.venv/lib/python3.10/site-packages/anthropic/_base_client.py\", line 1449, in _request\n    raise self._make_status_error_from_response(response) from None\nanthropic.BadRequestError: 400 tools.2.custom.input_schema: Field required (request_id: req_011ChufBFwPLFYgk4FNiMxt1, path: /v1/messages, type: invalid_request_error)\n",
+        "passed": false,
+        "grades": [],
+        "metrics": {
+          "time": 0.6640398502349854
+        }
+      },
+      {
+        "task_id": "total_shirts_belts",
+        "task_description": "Multi-product lookup + calculation (3 x 29.99 + 2 x 24.99)",
+        "query": "3 shirts and 2 belts, what's my total?",
+        "category": "multi_tool",
+        "error": "Traceback (most recent call last):\n  File \"/var/folders/7k/l2s3tftx1rjf9vt40yr70cr80000gn/T/ipykernel_83761/2431750912.py\", line 35, in run_single_task\n    raw = agent_fn(task[\"query\"], eval_mode=True, model=model)\n  File \"/var/folders/7k/l2s3tftx1rjf9vt40yr70cr80000gn/T/ipykernel_83761/3797432823.py\", line 125, in run_agent\n    response = call_claude(messages, tools=ALL_TOOL_SPECS, model=model)\n  File \"/var/folders/7k/l2s3tftx1rjf9vt40yr70cr80000gn/T/ipykernel_83761/3797432823.py\", line 103, in call_claude\n    return client.messages.create(\n  File \"/Users/valentin/Code/Basecamp-Exercises/.venv/lib/python3.10/site-packages/anthropic/_utils/_utils.py\", line 294, in wrapper\n    return func(*args, **kwargs)\n  File \"/Users/valentin/Code/Basecamp-Exercises/.venv/lib/python3.10/site-packages/anthropic/resources/messages/messages.py\", line 1309, in create\n    return self._post(\n  File \"/Users/valentin/Code/Basecamp-Exercises/.venv/lib/python3.10/site-packages/anthropic/_base_client.py\", line 1818, in post\n    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))\n  File \"/Users/valentin/Code/Basecamp-Exercises/.venv/lib/python3.10/site-packages/anthropic/_base_client.py\", line 1344, in request\n    return self._request(cast_to, options, stream=stream, stream_cls=stream_cls)\n  File \"/Users/valentin/Code/Basecamp-Exercises/.venv/lib/python3.10/site-packages/anthropic/_base_client.py\", line 1449, in _request\n    raise self._make_status_error_from_response(response) from None\nanthropic.BadRequestError: 400 tools.2.custom.input_schema: Field required (request_id: req_011ChufBJ3PmEGJJnhdGDpAy, path: /v1/messages, type: invalid_request_error)\n",
+        "passed": false,
+        "grades": [],
+        "metrics": {
+          "time": 1.1772370338439941
+        }
+      },
+      {
+        "task_id": "discount_jacket",
+        "task_description": "Product lookup + percentage discount (89.99 x 0.8)",
+        "query": "What's 20% off a jacket?",
+        "category": "multi_tool",
+        "error": "Traceback (most recent call last):\n  File \"/var/folders/7k/l2s3tftx1rjf9vt40yr70cr80000gn/T/ipykernel_83761/2431750912.py\", line 35, in run_single_task\n    raw = agent_fn(task[\"query\"], eval_mode=True, model=model)\n  File \"/var/folders/7k/l2s3tftx1rjf9vt40yr70cr80000gn/T/ipykernel_83761/3797432823.py\", line 125, in run_agent\n    response = call_claude(messages, tools=ALL_TOOL_SPECS, model=model)\n  File \"/var/folders/7k/l2s3tftx1rjf9vt40yr70cr80000gn/T/ipykernel_83761/3797432823.py\", line 103, in call_claude\n    return client.messages.create(\n  File \"/Users/valentin/Code/Basecamp-Exercises/.venv/lib/python3.10/site-packages/anthropic/_utils/_utils.py\", line 294, in wrapper\n    return func(*args, **kwargs)\n  File \"/Users/valentin/Code/Basecamp-Exercises/.venv/lib/python3.10/site-packages/anthropic/resources/messages/messages.py\", line 1309, in create\n    return self._post(\n  File \"/Users/valentin/Code/Basecamp-Exercises/.venv/lib/python3.10/site-packages/anthropic/_base_client.py\", line 1818, in post\n    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))\n  File \"/Users/valentin/Code/Basecamp-Exercises/.venv/lib/python3.10/site-packages/anthropic/_base_client.py\", line 1344, in request\n    return self._request(cast_to, options, stream=stream, stream_cls=stream_cls)\n  File \"/Users/valentin/Code/Basecamp-Exercises/.venv/lib/python3.10/site-packages/anthropic/_base_client.py\", line 1449, in _request\n    raise self._make_status_error_from_response(response) from None\nanthropic.BadRequestError: 400 tools.2.custom.input_schema: Field required (request_id: req_011ChufBHuxEUxcS7AY3Rman, path: /v1/messages, type: invalid_request_error)\n",
+        "passed": false,
+        "grades": [],
+        "metrics": {
+          "time": 1.1352260112762451
+        }
+      },
+      {
+        "task_id": "catalog_overview",
+        "task_description": "Open-ended question about the catalog",
+        "query": "What do you sell?",
+        "category": "open_ended",
+        "error": "Traceback (most recent call last):\n  File \"/var/folders/7k/l2s3tftx1rjf9vt40yr70cr80000gn/T/ipykernel_83761/2431750912.py\", line 35, in run_single_task\n    raw = agent_fn(task[\"query\"], eval_mode=True, model=model)\n  File \"/var/folders/7k/l2s3tftx1rjf9vt40yr70cr80000gn/T/ipykernel_83761/3797432823.py\", line 125, in run_agent\n    response = call_claude(messages, tools=ALL_TOOL_SPECS, model=model)\n  File \"/var/folders/7k/l2s3tftx1rjf9vt40yr70cr80000gn/T/ipykernel_83761/3797432823.py\", line 103, in call_claude\n    return client.messages.create(\n  File \"/Users/valentin/Code/Basecamp-Exercises/.venv/lib/python3.10/site-packages/anthropic/_utils/_utils.py\", line 294, in wrapper\n    return func(*args, **kwargs)\n  File \"/Users/valentin/Code/Basecamp-Exercises/.venv/lib/python3.10/site-packages/anthropic/resources/messages/messages.py\", line 1309, in create\n    return self._post(\n  File \"/Users/valentin/Code/Basecamp-Exercises/.venv/lib/python3.10/site-packages/anthropic/_base_client.py\", line 1818, in post\n    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))\n  File \"/Users/valentin/Code/Basecamp-Exercises/.venv/lib/python3.10/site-packages/anthropic/_base_client.py\", line 1344, in request\n    return self._request(cast_to, options, stream=stream, stream_cls=stream_cls)\n  File \"/Users/valentin/Code/Basecamp-Exercises/.venv/lib/python3.10/site-packages/anthropic/_base_client.py\", line 1449, in _request\n    raise self._make_status_error_from_response(response) from None\nanthropic.BadRequestError: 400 tools.2.custom.input_schema: Field required (request_id: req_011ChufBGkFgAVvkURSXRqpZ, path: /v1/messages, type: invalid_request_error)\n",
+        "passed": false,
+        "grades": [],
+        "metrics": {
+          "time": 0.3022890090942383
+        }
+      }
+    ]
+  ],
+  "config": {
+    "model": null,
+    "num_runs": 1,
+    "num_tasks": 6
+  }
+}
